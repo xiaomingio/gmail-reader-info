@@ -1,0 +1,67 @@
+<!doctype html>
+<!--
+文件说明：Gmail Reader 的公开应用说明，披露只读功能和授权范围。
+对应文档：privacy.html
+-->
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Gmail Reader is a private local tool for searching and reading Gmail messages and finding verification codes at the user's request.">
+  <meta name="color-scheme" content="light dark">
+  <title>Gmail Reader — private, read-only email access</title>
+  <link rel="stylesheet" href="styles.css">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%23205aa8'/%3E%3Cpath d='M7 10h18v13H7zM7 10l9 7 9-7' fill='none' stroke='white' stroke-width='2' stroke-linejoin='round'/%3E%3C/svg%3E">
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+  <header class="site-header">
+    <a class="brand" href="index.html" aria-label="Gmail Reader home"><span class="brand-mark" aria-hidden="true">↳</span> Gmail Reader</a>
+    <nav aria-label="Main navigation">
+      <a href="index.html" aria-current="page">Overview</a>
+      <a href="privacy.html">Privacy policy</a>
+    </nav>
+  </header>
+  <main id="main">
+    <section class="intro" aria-labelledby="intro-title">
+      <div class="intro-copy">
+        <p class="eyebrow">Private email utility</p>
+        <h1 id="intro-title">Read the email<br>you need.</h1>
+        <p class="lead">Gmail Reader is a local, read-only tool for personal Gmail searches, message reading, and finding verification codes you request.</p>
+        <a class="primary-link" href="privacy.html">Read the privacy policy <span aria-hidden="true">→</span></a>
+      </div>
+      <aside class="access-note" aria-labelledby="access-title">
+        <span class="permission-label">Read-only access</span>
+        <h2 id="access-title">Your mailbox stays under your control.</h2>
+        <p>The tool runs on your device and connects to Google through Gmail API authorization.</p>
+        <p>It does not send messages, change labels or read status, or delete email.</p>
+      </aside>
+    </section>
+    <section class="details" aria-labelledby="purpose-title">
+      <div>
+        <h2 id="purpose-title">What it does</h2>
+        <ul>
+          <li>Search messages by the criteria you provide.</li>
+          <li>Read selected messages and return the information you request.</li>
+          <li>Find verification codes or confirmation links for a sign-in or other action you initiated.</li>
+        </ul>
+      </div>
+      <div>
+        <h2>What you authorize</h2>
+        <p>The <code>gmail.readonly</code> permission allows access to your entire mailbox. Search filters limit each task; they do not narrow the permission granted by Google.</p>
+        <p>OAuth tokens and necessary email results are stored on the device running the tool. You can revoke access through your <a href="https://myaccount.google.com/connections">Google Account connections</a>.</p>
+      </div>
+    </section>
+    <section class="closing-note" aria-labelledby="availability-title">
+      <h2 id="availability-title">Personal use</h2>
+      <p>Gmail Reader is privately configured for its users. It is not a webmail service, and this website does not offer public registration or access to a mailbox.</p>
+      <p>For questions, use <a href="https://github.com/xiaomingio/gmail-reader-info/issues">project support</a>. Do not include private messages, verification codes, or access tokens.</p>
+    </section>
+  </main>
+  <footer class="site-footer">
+    <span>Gmail Reader</span>
+    <a href="privacy.html">Privacy policy</a>
+    <span>Independent tool; not affiliated with Google.</span>
+  </footer>
+</body>
+</html>
